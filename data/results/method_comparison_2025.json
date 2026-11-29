@@ -1,0 +1,66 @@
+{
+    "year": 2025,
+    "ndvi_threshold": 0.0,
+    "total_samples": 450,
+    "class_distribution": {
+        "0": 150,
+        "1": 150,
+        "2": 150
+    },
+    "ndvi_valid_samples": 450,
+    "ndvi_valid_distribution": {
+        "0": 150,
+        "1": 150,
+        "2": 150
+    },
+    "methods": {
+        "random_forest": {
+            "accuracy": 0.9955555555555555,
+            "precision": 1.0,
+            "recall": 0.9866666666666667,
+            "f1": 0.9932885906040269,
+            "confusion_matrix": [
+                [
+                    300,
+                    0
+                ],
+                [
+                    2,
+                    148
+                ]
+            ]
+        },
+        "ndvi": {
+            "accuracy": 0.9933333333333333,
+            "precision": 0.9803921568627451,
+            "recall": 1.0,
+            "f1": 0.99009900990099,
+            "confusion_matrix": [
+                [
+                    297,
+                    3
+                ],
+                [
+                    0,
+                    150
+                ]
+            ]
+        }
+    },
+    "ndvi_valid_only": {
+        "accuracy": 0.9933333333333333,
+        "precision": 0.9803921568627451,
+        "recall": 1.0,
+        "f1": 0.99009900990099,
+        "confusion_matrix": [
+            [
+                297,
+                3
+            ],
+            [
+                0,
+                150
+            ]
+        ]
+    }
+}
