@@ -20,8 +20,10 @@ FEATURE_BANDS = [
 ]
 
 
-def load_class_polygons(class_name, class_id):
-    path = Path(f"data/training/labels/training_{class_name}.geojson")
+def load_class_polygons(class_name, class_id, dataset="training"):
+    path = Path(
+        f"data/{dataset}/labels/{dataset}_{class_name}.geojson"
+    )
 
     with path.open(encoding="utf-8") as file:
         data = json.load(file)
@@ -38,9 +40,9 @@ def load_class_polygons(class_name, class_id):
     return ee.FeatureCollection(features)
 
 
-def load_training_polygons():
+def load_polygons(dataset="training"):
     collections = [
-        load_class_polygons(name, class_id)
+        load_class_polygons(name, class_id, dataset)
         for name, class_id in CLASS_CONFIG.items()
     ]
 
@@ -50,6 +52,14 @@ def load_training_polygons():
         result = result.merge(collection)
 
     return result
+
+
+def load_training_polygons():
+    return load_polygons("training")
+
+
+def load_validation_polygons():
+    return load_polygons("validation")
 
 
 def extract_training_samples(image, polygons, samples_per_class=300):
