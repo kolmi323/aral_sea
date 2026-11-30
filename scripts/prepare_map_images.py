@@ -13,17 +13,27 @@ from config.settings import YEARS
 ROOT = Path(__file__).resolve().parents[1]
 MAPS_DIR = ROOT / "data/results/maps"
 
-COLORS = {
-    0: (33, 102, 172, 255),
-    1: (26, 150, 65, 255),
-    2: (244, 208, 63, 255)
+METHODS = {
+    "classification": {
+        0: (33, 102, 172, 255),
+        1: (26, 150, 65, 255),
+        2: (244, 208, 63, 255)
+    },
+    "ndvi": {
+        0: (33, 102, 172, 255),
+        1: (244, 208, 63, 255)
+    }
 }
 
 
-def prepare_map(year):
-    source_path = MAPS_DIR / f"classification_{year}.tif"
-    image_path = MAPS_DIR / f"classification_{year}.png"
-    metadata_path = MAPS_DIR / f"classification_{year}.json"
+def prepare_map(year, method):
+    source_path = MAPS_DIR / f"{method}_{year}.tif"
+    image_path = MAPS_DIR / f"{method}_{year}.png"
+    metadata_path = MAPS_DIR / f"{method}_{year}.json"
+
+    if not source_path.exists():
+        print(f"Файл пока отсутствует: {source_path.name}")
+        return
 
     with rasterio.open(source_path) as dataset:
         ratio = min(
@@ -37,7 +47,8 @@ def prepare_map(year):
         data = dataset.read(
             1,
             out_shape=(height, width),
-            resampling=Resampling.nearest
+            resampling=Resampling.nearest,
+            masked=True
         )
 
         west, south, east, north = transform_bounds(
@@ -51,13 +62,16 @@ def prepare_map(year):
         dtype=np.uint8
     )
 
-    for class_id, color in COLORS.items():
-        rgba[data == class_id] = color
+    valid = ~np.ma.getmaskarray(data)
 
-    Image.fromarray(rgba, mode="RGBA").save(image_path)
+    for class_id, color in METHODS[method].items():
+        rgba[(data.data == class_id) & valid] = color
+
+    Image.fromarray(rgba).save(image_path)
 
     metadata = {
         "year": year,
+        "method": method,
         "bounds": [
             [south, west],
             [north, east]
@@ -67,12 +81,13 @@ def prepare_map(year):
     with metadata_path.open("w", encoding="utf-8") as file:
         json.dump(metadata, file, indent=4)
 
-    print(f"Подготовлена карта: {year}")
+    print(f"Подготовлена карта: {method}_{year}")
 
 
 def main():
-    for year in YEARS:
-        prepare_map(year)
+    for method in METHODS:
+        for year in YEARS:
+            prepare_map(year, method)
 
 
 if __name__ == "__main__":

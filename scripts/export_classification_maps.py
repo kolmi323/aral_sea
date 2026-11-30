@@ -18,7 +18,7 @@ def export_map(year, classifier, region, sea_region):
     image = (
         classified
         .clip(sea_region)
-        .unmask(255)
+        .unmask(value=255, sameFootprint=False)
         .toByte()
     )
 
@@ -27,9 +27,9 @@ def export_map(year, classifier, region, sea_region):
     task = ee.batch.Export.image.toDrive(
         image=image,
         description=name,
-        folder="AralSeaMonitor",
+        folder="AralSeaMonitor_RF",
         fileNamePrefix=name,
-        region=sea_region,
+        region=sea_region.bounds(),
         scale=120,
         crs="EPSG:3857",
         maxPixels=1e10,
@@ -54,6 +54,9 @@ def main():
     print("Random Forest обучен")
 
     for year in YEARS:
+        if year == 2025:
+            continue
+
         export_map(year, classifier, region, sea_region)
 
 
