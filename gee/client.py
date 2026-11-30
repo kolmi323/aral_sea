@@ -1,6 +1,7 @@
-import ee
 
-from config.settings import EE_PROJECT_ID
+import os
+
+import ee
 
 
 def authenticate():
@@ -8,7 +9,14 @@ def authenticate():
 
 
 def initialize():
-    ee.Initialize(project=EE_PROJECT_ID)
+    project_id = os.getenv("EE_PROJECT_ID")
+
+    if not project_id:
+        raise RuntimeError(
+            "Не задана переменная окружения EE_PROJECT_ID"
+        )
+
+    ee.Initialize(project=project_id)
 
 
 def check_connection():

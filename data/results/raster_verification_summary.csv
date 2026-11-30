@@ -1,0 +1,3 @@
+method,observations,mean_absolute_difference_percent,max_absolute_difference_percent,mean_absolute_difference_km2
+NDVI,9,0.4906,1.5298,117.9126
+Random Forest,9,0.1026,0.2161,14.6275

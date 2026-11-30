@@ -8,18 +8,41 @@ def main():
 
     tasks = ee.batch.Task.list()
 
-    for task in tasks:
-        status = task.status()
-        description = status.get("description", "")
+    for prefix, title in [
+        ("classification_", "Random Forest"),
+        ("ndvi_", "NDVI")
+    ]:
+        print(f"\n{'=' * 45}")
+        print(title)
+        print('=' * 45)
 
-        if not description.startswith("classification_"):
-            continue
+        seen = set()
+        counts = {}
 
-        print(f"\nЗадача: {description}")
-        print(f"Статус: {status.get('state')}")
+        for task in tasks:
+            status = task.status()
+            description = status.get("description", "")
 
-        if status.get("error_message"):
-            print(f"Ошибка: {status['error_message']}")
+            if not description.startswith(prefix):
+                continue
+
+            if description in seen:
+                continue
+
+            seen.add(description)
+
+            state = status.get("state", "UNKNOWN")
+            counts[state] = counts.get(state, 0) + 1
+
+            print(f"{description}: {state}")
+
+            if status.get("error_message"):
+                print(f"Ошибка: {status['error_message']}")
+
+        print("\nИтого:")
+
+        for state, count in counts.items():
+            print(f"{state}: {count}")
 
 
 if __name__ == "__main__":

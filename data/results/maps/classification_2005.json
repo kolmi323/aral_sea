@@ -1,5 +1,6 @@
 {
     "year": 2005,
+    "method": "classification",
     "bounds": [
         [
             43.582638033647434,

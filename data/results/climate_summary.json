@@ -1,0 +1,64 @@
+{
+    "start_year": 1987,
+    "end_year": 2025,
+    "climate_observations": 39,
+    "matched_observations": 9,
+    "mean_temperature": 10.802820512820514,
+    "mean_summer_temperature": 26.68846153846153,
+    "mean_precipitation": 158.6866666666667,
+    "trends": [
+        {
+            "indicator": "mean_temp_c",
+            "trend_per_year": 0.06119028340080972,
+            "trend_per_decade": 0.6119028340080972,
+            "r_squared": 0.4436487435632804,
+            "p_value": 3.6924037235117524e-06
+        },
+        {
+            "indicator": "summer_temp_c",
+            "trend_per_year": 0.053817813765182174,
+            "trend_per_decade": 0.5381781376518218,
+            "r_squared": 0.38930687634699834,
+            "p_value": 2.1949889010067642e-05
+        },
+        {
+            "indicator": "precipitation_mm",
+            "trend_per_year": -1.1955283400809718,
+            "trend_per_decade": -11.955283400809718,
+            "r_squared": 0.1408611498007165,
+            "p_value": 0.018553878654715892
+        }
+    ],
+    "correlations": [
+        {
+            "indicator": "mean_temp_c",
+            "observations": 9,
+            "pearson_r": -0.7743226331475188,
+            "pearson_p": 0.014302320138041287,
+            "spearman_r": -0.9,
+            "spearman_p": 0.0009430623223403288
+        },
+        {
+            "indicator": "summer_temp_c",
+            "observations": 9,
+            "pearson_r": -0.7853317554461534,
+            "pearson_p": 0.012145872745502948,
+            "spearman_r": -0.8333333333333333,
+            "spearman_p": 0.005265691029161747
+        },
+        {
+            "indicator": "precipitation_mm",
+            "observations": 9,
+            "pearson_r": 0.3041235336099931,
+            "pearson_p": 0.4262320012205863,
+            "spearman_r": 0.5666666666666667,
+            "spearman_p": 0.1116329876114912
+        }
+    ],
+    "limitations": [
+        "Only nine historical water area observations",
+        "Water area data provenance requires verification",
+        "Correlation does not establish causation",
+        "Analysis covers the selected regional polygon"
+    ]
+}

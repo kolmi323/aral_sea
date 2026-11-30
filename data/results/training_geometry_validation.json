@@ -1,0 +1,985 @@
+{
+    "projection": "EPSG:32640",
+    "distance_thresholds_m": [
+        30,
+        90
+    ],
+    "summary": {
+        "geometry_complete": false,
+        "within_dataset_cross_class": {
+            "pairs": 12,
+            "available_pairs": 12,
+            "intersecting_pairs": 0,
+            "positive_area_overlap_pairs": 0,
+            "pairs_within_30m": 0,
+            "pairs_within_90m": 0,
+            "minimum_distance_m": 1646.225040974303
+        },
+        "same_year_train_validation": {
+            "pairs": 9,
+            "available_pairs": 9,
+            "intersecting_pairs": 2,
+            "positive_area_overlap_pairs": 2,
+            "pairs_within_30m": 2,
+            "pairs_within_90m": 2,
+            "minimum_distance_m": 0.0
+        },
+        "historical_train_validation": {
+            "pairs": 18,
+            "available_pairs": 18,
+            "intersecting_pairs": 8,
+            "positive_area_overlap_pairs": 8,
+            "pairs_within_30m": 8,
+            "pairs_within_90m": 8,
+            "minimum_distance_m": 0.0
+        }
+    },
+    "files": [
+        {
+            "dataset": "training",
+            "year": 1987,
+            "class_name": "water",
+            "path": "data/training/historical/labels/training_1987_water.geojson",
+            "feature_count": 16,
+            "valid_count": 15,
+            "issues": [
+                {
+                    "feature": 10,
+                    "error": "Self-intersection[59.1897298978409 45.8110730305501]"
+                }
+            ],
+            "union_area_km2": 12230.063244930474
+        },
+        {
+            "dataset": "training",
+            "year": 1987,
+            "class_name": "vegetation",
+            "path": "data/training/historical/labels/training_1987_vegetation.geojson",
+            "feature_count": 14,
+            "valid_count": 14,
+            "issues": [],
+            "union_area_km2": 87.30476304056496
+        },
+        {
+            "dataset": "training",
+            "year": 1987,
+            "class_name": "land",
+            "path": "data/training/historical/labels/training_1987_land.geojson",
+            "feature_count": 18,
+            "valid_count": 18,
+            "issues": [],
+            "union_area_km2": 11515.466089471967
+        },
+        {
+            "dataset": "training",
+            "year": 2005,
+            "class_name": "water",
+            "path": "data/training/historical/labels/training_2005_water.geojson",
+            "feature_count": 16,
+            "valid_count": 16,
+            "issues": [],
+            "union_area_km2": 5120.69916963712
+        },
+        {
+            "dataset": "training",
+            "year": 2005,
+            "class_name": "vegetation",
+            "path": "data/training/historical/labels/training_2005_vegetation.geojson",
+            "feature_count": 20,
+            "valid_count": 20,
+            "issues": [],
+            "union_area_km2": 313.93288063500404
+        },
+        {
+            "dataset": "training",
+            "year": 2005,
+            "class_name": "land",
+            "path": "data/training/historical/labels/training_2005_land.geojson",
+            "feature_count": 15,
+            "valid_count": 15,
+            "issues": [],
+            "union_area_km2": 11762.23491739042
+        },
+        {
+            "dataset": "training",
+            "year": 2025,
+            "class_name": "water",
+            "path": "data/training/labels/training_water.geojson",
+            "feature_count": 18,
+            "valid_count": 18,
+            "issues": [],
+            "union_area_km2": 583.0048726626861
+        },
+        {
+            "dataset": "training",
+            "year": 2025,
+            "class_name": "vegetation",
+            "path": "data/training/labels/training_vegetation.geojson",
+            "feature_count": 17,
+            "valid_count": 17,
+            "issues": [],
+            "union_area_km2": 113.8941226314988
+        },
+        {
+            "dataset": "training",
+            "year": 2025,
+            "class_name": "land",
+            "path": "data/training/labels/training_land.geojson",
+            "feature_count": 13,
+            "valid_count": 13,
+            "issues": [],
+            "union_area_km2": 9354.772829843403
+        },
+        {
+            "dataset": "validation",
+            "year": 2025,
+            "class_name": "water",
+            "path": "data/validation/labels/validation_water.geojson",
+            "feature_count": 12,
+            "valid_count": 12,
+            "issues": [],
+            "union_area_km2": 459.2615383689342
+        },
+        {
+            "dataset": "validation",
+            "year": 2025,
+            "class_name": "vegetation",
+            "path": "data/validation/labels/validation_vegetation.geojson",
+            "feature_count": 16,
+            "valid_count": 16,
+            "issues": [],
+            "union_area_km2": 35.48942725515809
+        },
+        {
+            "dataset": "validation",
+            "year": 2025,
+            "class_name": "land",
+            "path": "data/validation/labels/validation_land.geojson",
+            "feature_count": 9,
+            "valid_count": 9,
+            "issues": [],
+            "union_area_km2": 5303.667138188244
+        }
+    ],
+    "comparisons": [
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                1987,
+                "water"
+            ],
+            "right": [
+                "training",
+                1987,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 3436.2497695578886,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                1987,
+                "water"
+            ],
+            "right": [
+                "training",
+                1987,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 1646.225040974303,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                1987,
+                "vegetation"
+            ],
+            "right": [
+                "training",
+                1987,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 7674.22725718072,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                2005,
+                "water"
+            ],
+            "right": [
+                "training",
+                2005,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 2049.620402630307,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                2005,
+                "water"
+            ],
+            "right": [
+                "training",
+                2005,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 6105.472625324658,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                2005,
+                "vegetation"
+            ],
+            "right": [
+                "training",
+                2005,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 4364.890621084993,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                2025,
+                "water"
+            ],
+            "right": [
+                "training",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 17750.43520339922,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                2025,
+                "water"
+            ],
+            "right": [
+                "training",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 16180.94099703237,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "training",
+                2025,
+                "vegetation"
+            ],
+            "right": [
+                "training",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 17689.051456526726,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 3907.4106052221396,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 20810.463535931198,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "within_dataset_cross_class",
+            "left": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 35924.32192337829,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 72802646.76316997,
+            "overlap_percent_left": 0.5952761265837906,
+            "overlap_percent_right": 15.852110547233789,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 8552.552935580288,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 181869261.10120207,
+            "overlap_percent_left": 1.4870672167340537,
+            "overlap_percent_right": 3.4291228382656276,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 140468.3419469166,
+            "overlap_percent_left": 0.16089424798238086,
+            "overlap_percent_right": 0.0305856968658402,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 496.31002031915637,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 58905.94670015374,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 1954.3263510911333,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 13159.463996287133,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                1987,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 274102063.7829134,
+            "overlap_percent_left": 2.3802950019844324,
+            "overlap_percent_right": 5.1681611353262245,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 147786839.33332646,
+            "overlap_percent_left": 2.886067594238297,
+            "overlap_percent_right": 32.17923274354541,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 3982.6454271621333,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 35134667.63008646,
+            "overlap_percent_left": 0.6861302815524759,
+            "overlap_percent_right": 0.6624598926487045,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 2343.2478288453017,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 6498025.704586872,
+            "overlap_percent_left": 2.069877386351843,
+            "overlap_percent_right": 18.309750838941586,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 12961.886553048094,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 1722.2466363170697,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 7236.383247513637,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "historical_train_validation",
+            "left": [
+                "training",
+                2005,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 232493073.08544648,
+            "overlap_percent_left": 1.9766062718378998,
+            "overlap_percent_right": 4.383628667255825,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 69134961.99196999,
+            "overlap_percent_left": 11.858384935312532,
+            "overlap_percent_right": 15.053505729546298,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 38727.275332311845,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "water"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 15119.615235180052,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 27780.393151743294,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 627.4042221330252,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "vegetation"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 33950.04323803086,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "water"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 7445.159357698647,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "vegetation"
+            ],
+            "status": "ok",
+            "intersects": false,
+            "overlap_m2": 0.0,
+            "overlap_percent_left": 0.0,
+            "overlap_percent_right": 0.0,
+            "distance_m": 20676.346527806192,
+            "within_30m": false,
+            "within_90m": false
+        },
+        {
+            "category": "same_year_train_validation",
+            "left": [
+                "training",
+                2025,
+                "land"
+            ],
+            "right": [
+                "validation",
+                2025,
+                "land"
+            ],
+            "status": "ok",
+            "intersects": true,
+            "overlap_m2": 1952825991.173317,
+            "overlap_percent_left": 20.875183467239864,
+            "overlap_percent_right": 36.82029698116407,
+            "distance_m": 0.0,
+            "within_30m": true,
+            "within_90m": true
+        }
+    ]
+}

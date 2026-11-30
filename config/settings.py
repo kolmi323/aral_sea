@@ -1,6 +1,7 @@
+
 import os
 
-EE_PROJECT_ID = os.environ["EE_PROJECT_ID"]
+EE_PROJECT_ID = os.getenv("EE_PROJECT_ID")
 
 YEARS = [
     1987,
